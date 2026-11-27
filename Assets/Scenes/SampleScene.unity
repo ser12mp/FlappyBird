@@ -490,12 +490,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0cd44c1031e13a943bb63640046fad76, type: 3}
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.CanvasScaler
-  m_UiScaleMode: 0
+  m_UiScaleMode: 1
   m_ReferencePixelsPerUnit: 100
   m_ScaleFactor: 1
-  m_ReferenceResolution: {x: 800, y: 600}
+  m_ReferenceResolution: {x: 1920, y: 1080}
   m_ScreenMatchMode: 0
-  m_MatchWidthOrHeight: 0
+  m_MatchWidthOrHeight: 0.5
   m_PhysicalUnit: 3
   m_FallbackScreenDPI: 96
   m_DefaultSpriteDPI: 96
@@ -624,6 +624,12 @@ MonoBehaviour:
   gameOverPanel: {fileID: 1143952605}
   pipeSpawner: {fileID: 1036116995}
   scoreText: {fileID: 230646222}
+  player: {fileID: 884613787}
+  flapClip: {fileID: 8300000, guid: ceae0f78a57e4720bd873e011f63f6df, type: 3}
+  hitClip: {fileID: 8300000, guid: 2cbb46a8bc68459589ae34e87748623e, type: 3}
+  startClip: {fileID: 8300000, guid: a6da78894c6246598928129269d23fbc, type: 3}
+  newRecordClip: {fileID: 8300000, guid: 0db4c7a4a1c146a39d6d758a56a2a452, type: 3}
+  pointClip: {fileID: 8300000, guid: 20388035d6d541d8b18e7b65bf5bdcb3, type: 3}
 --- !u!1 &519420028
 GameObject:
   m_ObjectHideFlags: 0
@@ -877,7 +883,14 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b28da97ee7f6b4242a56c558a6bdfc94, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Player
-  force: 300
+  flyFrames:
+  - {fileID: -2014620975138379235, guid: 617c38493c4924197a0d2ead162d2b21, type: 3}
+  - {fileID: -9063101379179899830, guid: b529daa2090b3461d8fb59213e838ce0, type: 3}
+  - {fileID: -8349267519408472555, guid: 0803f69aaaf654ff7a4431658c04a94f, type: 3}
+  - {fileID: 8952661165725350425, guid: 89ae78bb49ff44220ad5b221136b2211, type: 3}
+  hitFrames:
+  - {fileID: -4587758691429324152, guid: 6b8101bab2e20410388f2814475bc5a2, type: 3}
+  - {fileID: 8367838668530597329, guid: 095b452533a3c4b9094882c1136ff9b1, type: 3}
 --- !u!50 &884613788
 Rigidbody2D:
   serializedVersion: 5
@@ -1234,7 +1247,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b068249aa6a774949982825e02618529, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PipeSpawner
-  timeToSpawn: 3
+  timeToSpawn: 1.5
   pipePrefab: {fileID: 7222479269848485665, guid: 4743da7e815064b9c9f1a148a375059c, type: 3}
   spawnTop: {fileID: 1515267453}
   spawnBottom: {fileID: 1258701687}
